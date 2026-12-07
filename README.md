@@ -23,10 +23,17 @@ DIRECTIVE   Learn, build, repeat
 CURRENT     Making projects for fun
 INSPIRATION Inventors, big ideas, and a little Tony Stark energy
 
-</div>
----
+## 02 / TECH MODULES
 
-## '03 / INVENTOR'S LOG'
+![C](https://img.shields.io/badge/C-101820?style=flat-square&logo=c&logoColor=FFB86B)
+![CSS3](https://img.shields.io/badge/CSS3-101820?style=flat-square&logo=css3&logoColor=FF6B3D)
+![JavaScript](https://img.shields.io/badge/JavaScript-101820?style=flat-square&logo=javascript&logoColor=FFB86B)
+![Java](https://img.shields.io/badge/Java-101820?style=flat-square&logo=openjdk&logoColor=FF6B3D)
+![Python](https://img.shields.io/badge/Python-101820?style=flat-square&logo=python&logoColor=FFB86B)
+![TypeScript](https://img.shields.io/badge/TypeScript-101820?style=flat-square&logo=typescript&logoColor=FF6B3D)
+![Markdown](https://img.shields.io/badge/Markdown-101820?style=flat-square&logo=markdown&logoColor=white)
+
+
 Click to open the lab notes ▸
 - 🔭 Working on: Add a project you’re building
 - 🌱 Learning: Add a language or skill you’re exploring
