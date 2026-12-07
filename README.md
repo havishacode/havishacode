@@ -36,9 +36,9 @@
 
 
 Click to open the lab notes ▸
-- 🔭 Working on: Add a project you’re building
-- 🌱 Learning: Add a language or skill you’re exploring
-- 💡 Next idea: Something fun you want to make
-- 🎯 Goal: Keep experimenting and get better with every build
+- 🔭 Working on: My own Jarvis 
+- 🌱 Learning: C++, python and competitive programming 
+- 💡 Next Idea: Maybe something a little social 
+- 🎯 Goal: Keep experimenting and Have fun with my projects. Also solve a lot of leetcode
 
 
