@@ -15,13 +15,14 @@
 
 ---
 
-## `01 / SYSTEM PROFILE`
+## 01 / SYSTEM PROFILE
 
-```text
-PILOT       @havishacode
-DIRECTIVE   Learn, build, repeat
-CURRENT     Making projects for fun
-INSPIRATION Inventors, big ideas, and a little Tony Stark energy
+| MODULE | STATUS |
+|---|---|
+| **PILOT** | `@havishacode` |
+| **DIRECTIVE** | Learn, build, repeat |
+| **CURRENT** | Making projects for fun |
+| **INSPIRATION** | Inventors, big ideas, and a little Tony Stark energy |
 
 ## 02 / TECH MODULES
 
