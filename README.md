@@ -1,26 +1,24 @@
+<div align="center">
 
-🚀 Welcome to Havisha's Lab
-# 💫 About Me:
-Striving to be the next tony stark<br>i code for fun <3
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&pause=1100&color=FFB86B&center=true&vCenter=true&width=650&height=50&lines=INVENTOR+MODE%3A+ONLINE;CODING+FOR+FUN;BUILDING+THE+NEXT+IDEA)](https://git.io/typing-svg)
 
+# `HAVI // BUILD MODE`
 
-## 🌐 Socials:
-[![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Hav Gehani) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:havishagehani123@gmail.com) 
+### Aspiring inventor. Curious coder. Future maker of cool things.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=havishacode&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=havishacode&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=havishacode&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+*Working on my own inventor origin story ⚡*
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=havishacode&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/havishacode)
+[![Repositories](https://img.shields.io/badge/PROJECTS-FF6B3D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/havishacode?tab=repositories)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=havishacode&icon=7&color=9)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## `01 / SYSTEM PROFILE`
+
+```text
+PILOT       @havishacode
+DIRECTIVE   Learn, build, repeat
+CURRENT     Making projects for fun
+INSPIRATION Inventors, big ideas, and a little Tony Stark energy
