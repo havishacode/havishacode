@@ -22,3 +22,17 @@ PILOT       @havishacode
 DIRECTIVE   Learn, build, repeat
 CURRENT     Making projects for fun
 INSPIRATION Inventors, big ideas, and a little Tony Stark energy
+02 / TECH MODULES
+
+03 / INVENTOR'S LOG
+Click to open the lab notes ▸
+- 🔭 Working on: Add a project you’re building
+- 🌱 Learning: Add a language or skill you’re exploring
+- 💡 Next idea: Something fun you want to make
+- 🎯 Goal: Keep experimenting and get better with every build
+
+04 / LIVE TELEMETRY
+<div align="center">
+</div><div align="center">END TRANSMISSION · Thanks for visiting ✦
+</div>
+```
